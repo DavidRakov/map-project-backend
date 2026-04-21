@@ -29,7 +29,7 @@ Before you run this you need to have these installed:
 
 4. Run the project
    ```
-   dotnet run
+   dotnet run --launch-profile "https"
    ```
 
 5. The server will start at `https://localhost:7115`
